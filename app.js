@@ -317,7 +317,7 @@ function buildUnitQuiz(u) {
       word: masked, wordDir: "ltr", optsDir: "ltr", hint: `معنى الكلمة الناقصة: ${hit[1]}`,
       options: shuffle([answer, ...distract]),
       answer: answer,
-      why: `${en} — ${ar}`
+      why: `${en} · ${ar}`
     });
   }
   return shuffle(qs).slice(0, 10);
